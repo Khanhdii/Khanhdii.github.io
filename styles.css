@@ -588,7 +588,6 @@ ul {
     padding-bottom: 20px;
     margin-bottom: 20px;
     border-bottom: 1px solid var(--border-color);
-    cursor: pointer;
 }
 
 .pub-card:last-child {
@@ -597,33 +596,56 @@ ul {
     margin-bottom: 0;
 }
 
-.pub-tag {
-    padding: 6px 12px;
-    border-radius: 6px;
-    font-size: 13px;
+.pub-number {
+    font-size: 32px;
     font-weight: 700;
-    color: var(--text-primary);
+    color: var(--accent-tertiary);
+    opacity: 0.5;
     flex-shrink: 0;
+    width: 40px;
+    text-align: center;
+    line-height: 1;
 }
 
-.journal-tag {
+.pub-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.pub-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.pub-badge {
+    padding: 4px 10px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.q1-badge {
+    background: rgba(6, 214, 160, 0.15);
+    color: #059669;
+}
+
+.q2-badge {
     background: rgba(255, 201, 60, 0.15);
     color: #D97706;
 }
 
-.conference-tag {
-    background: rgba(79, 70, 229, 0.15);
-    color: var(--accent-primary);
-}
-
-.submission-tag {
+.q4-badge {
     background: rgba(139, 92, 246, 0.15);
-    color: var(--accent-quaternary);
+    color: #7C3AED;
 }
 
-.ongoing-tag {
-    background: rgba(6, 214, 160, 0.15);
-    color: var(--accent-success);
+.cofirst-badge {
+    background: rgba(255, 107, 74, 0.15);
+    color: #EA580C;
 }
 
 .pub-content {
