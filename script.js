@@ -5,7 +5,7 @@ const navbar = document.getElementById('navbar');
 const hamburger = document.getElementById('hamburger');
 const navLinks = document.getElementById('navLinks');
 
-// Navbar shadow on scroll
+// Scroll effect for navbar
 window.addEventListener('scroll', () => {
     if (window.scrollY > 50) {
         navbar.classList.add('scrolled');
@@ -31,30 +31,30 @@ document.querySelectorAll('.nav-link').forEach(link => {
 // ========================================
 // SCROLL SPY - ACTIVE NAV LINK
 // ========================================
-const sections = document.querySelectorAll('section[id], header[id]');
+const sections = document.querySelectorAll('section, header');
+const navLinkElements = document.querySelectorAll('.nav-link');
 
-const observerOptions = {
-    root: null,
-    rootMargin: '-100px 0px -60% 0px',
-    threshold: 0
-};
-
-const observerCallback = (entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            const id = entry.target.getAttribute('id');
-            document.querySelectorAll('.nav-link').forEach(link => {
-                link.classList.remove('active');
-                if (link.getAttribute('href') === `#${id}`) {
-                    link.classList.add('active');
-                }
-            });
+function updateActiveNav() {
+    let current = '';
+    
+    sections.forEach(section => {
+        const sectionTop = section.offsetTop - 100;
+        const sectionHeight = section.offsetHeight;
+        
+        if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+            current = section.getAttribute('id');
         }
     });
-};
+    
+    navLinkElements.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+            link.classList.add('active');
+        }
+    });
+}
 
-const sectionObserver = new IntersectionObserver(observerCallback, observerOptions);
-sections.forEach(section => sectionObserver.observe(section));
+window.addEventListener('scroll', updateActiveNav);
 
 // ========================================
 // PUBLICATIONS FILTER
@@ -64,55 +64,51 @@ const pubCards = document.querySelectorAll('.pub-card');
 
 filterButtons.forEach(button => {
     button.addEventListener('click', () => {
-        // Update active button
+        // Remove active class from all buttons
         filterButtons.forEach(btn => btn.classList.remove('active'));
+        // Add active class to clicked button
         button.classList.add('active');
         
-        const filter = button.getAttribute('data-filter');
+        const filterValue = button.getAttribute('data-filter');
         
-        // Filter publications
         pubCards.forEach(card => {
             const category = card.getAttribute('data-category');
             
-            if (filter === 'all' || category === filter) {
-                card.classList.remove('hidden');
-                // Add fade-in animation
+            if (filterValue === 'all' || category === filterValue) {
+                card.style.display = 'flex';
                 card.style.opacity = '0';
                 setTimeout(() => {
                     card.style.opacity = '1';
+                    card.style.transition = 'opacity 0.3s ease';
                 }, 50);
             } else {
-                card.classList.add('hidden');
+                card.style.display = 'none';
             }
         });
     });
 });
 
 // ========================================
-// SCROLL FADE-IN ANIMATIONS
+// SCROLL ANIMATIONS (Intersection Observer)
 // ========================================
-const fadeElements = document.querySelectorAll('.section, .card, .timeline-item');
+const fadeElements = document.querySelectorAll('.section, .hero, .contact');
 
-const fadeObserverOptions = {
-    root: null,
-    rootMargin: '0px 0px -100px 0px',
-    threshold: 0.1
+const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
 };
 
-const fadeObserverCallback = (entries) => {
+const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            fadeObserver.unobserve(entry.target);
+            entry.target.classList.add('fade-in', 'visible');
         }
     });
-};
+}, observerOptions);
 
-const fadeObserver = new IntersectionObserver(fadeObserverCallback, fadeObserverOptions);
-
-fadeElements.forEach(element => {
-    element.classList.add('fade-in');
-    fadeObserver.observe(element);
+fadeElements.forEach(el => {
+    el.classList.add('fade-in');
+    observer.observe(el);
 });
 
 // ========================================
@@ -120,20 +116,18 @@ fadeElements.forEach(element => {
 // ========================================
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
-        const href = this.getAttribute('href');
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
         
-        // Skip if it's just "#"
-        if (href === '#') {
-            e.preventDefault();
-            return;
-        }
+        if (targetId === '#') return;
         
-        const target = document.querySelector(href);
-        if (target) {
-            e.preventDefault();
-            const offsetTop = target.offsetTop - 80; // Account for fixed navbar
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+            const navHeight = navbar.offsetHeight;
+            const targetPosition = targetElement.offsetTop - navHeight;
+            
             window.scrollTo({
-                top: offsetTop,
+                top: targetPosition,
                 behavior: 'smooth'
             });
         }
@@ -141,25 +135,22 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 });
 
 // ========================================
-// DOWNLOAD CV BUTTONS (placeholder)
+// DOWNLOAD CV BUTTONS
 // ========================================
 document.getElementById('downloadCV')?.addEventListener('click', (e) => {
     e.preventDefault();
-    alert('CV download link will be added here!');
+    // Add your CV PDF link here later
+    alert('CV download link will be added soon!');
 });
 
 document.getElementById('downloadCVFooter')?.addEventListener('click', (e) => {
     e.preventDefault();
-    alert('CV download link will be added here!');
+    // Add your CV PDF link here later
+    alert('CV download link will be added soon!');
 });
 
 // ========================================
-// INITIALIZE - Set first nav link as active
+// INITIALIZE
 // ========================================
-document.addEventListener('DOMContentLoaded', () => {
-    // Set About as initially active
-    document.querySelector('.nav-link[href="#about"]')?.classList.add('active');
-    
-    // Trigger initial scroll check
-    window.dispatchEvent(new Event('scroll'));
-});
+// Set initial active nav link
+updateActiveNav();
