@@ -2,32 +2,39 @@
    ROOT VARIABLES & RESET
    ========================================== */
 :root {
+    /* Custom Color Palette - Fresh, Modern, Light */
+    --color-light-purple: #f2d1ff;
+    --color-medium-purple: #d888ff;
+    --color-pink: #e8749a;
+    --color-dark-purple: #714a95;
+    --color-deep-purple: #281941;
+    
     /* Colors */
-    --primary: #6366f1;
-    --primary-dark: #4f46e5;
-    --primary-light: #818cf8;
-    --secondary: #8b5cf6;
-    --accent: #ec4899;
+    --primary: #d888ff;
+    --primary-dark: #714a95;
+    --primary-light: #f2d1ff;
+    --secondary: #e8749a;
+    --accent: #d888ff;
     --success: #10b981;
     --warning: #f59e0b;
     --error: #ef4444;
     
-    /* Backgrounds */
-    --bg-primary: #0f172a;
-    --bg-secondary: #1e293b;
-    --bg-card: #1e293b;
-    --bg-hover: #334155;
+    /* Backgrounds - Light Theme */
+    --bg-primary: #ffffff;
+    --bg-secondary: #fafafa;
+    --bg-card: #ffffff;
+    --bg-hover: #f8f5fc;
     
     /* Text */
-    --text-primary: #f1f5f9;
-    --text-secondary: #cbd5e1;
-    --text-muted: #94a3b8;
+    --text-primary: #281941;
+    --text-secondary: #5a4a6b;
+    --text-muted: #9a8aa8;
     
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    --gradient-secondary: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    --gradient-primary: linear-gradient(135deg, #f2d1ff 0%, #d888ff 100%);
+    --gradient-secondary: linear-gradient(135deg, #e8749a 0%, #d888ff 100%);
     --gradient-success: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
-    --gradient-warm: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+    --gradient-warm: linear-gradient(135deg, #f2d1ff 0%, #e8749a 100%);
     
     /* Spacing */
     --spacing-xs: 0.5rem;
@@ -42,12 +49,12 @@
     --radius-lg: 1.5rem;
     --radius-xl: 2rem;
     
-    /* Shadows */
-    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
-    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.4);
-    --shadow-glow: 0 0 30px rgba(99, 102, 241, 0.3);
+    /* Shadows - Soft and Light */
+    --shadow-sm: 0 1px 2px 0 rgba(40, 25, 65, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(40, 25, 65, 0.1);
+    --shadow-lg: 0 10px 15px -3px rgba(40, 25, 65, 0.1);
+    --shadow-xl: 0 20px 25px -5px rgba(40, 25, 65, 0.15);
+    --shadow-glow: 0 0 30px rgba(216, 136, 255, 0.3);
     
     /* Transitions */
     --transition-fast: 150ms ease-in-out;
@@ -102,7 +109,7 @@ body {
     font-size: 3rem;
     font-weight: 700;
     margin-bottom: var(--spacing-sm);
-    background: linear-gradient(135deg, var(--primary-light), var(--secondary));
+    background: linear-gradient(135deg, var(--color-medium-purple), var(--color-pink));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -111,7 +118,7 @@ body {
 .section-line {
     width: 80px;
     height: 4px;
-    background: var(--gradient-primary);
+    background: var(--gradient-secondary);
     margin: 0 auto var(--spacing-md);
     border-radius: 2px;
 }
@@ -132,14 +139,14 @@ body {
     left: 0;
     right: 0;
     z-index: 1000;
-    background: rgba(15, 23, 42, 0.9);
+    background: rgba(255, 255, 255, 0.95);
     backdrop-filter: blur(20px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(242, 209, 255, 0.3);
     transition: all var(--transition-base);
 }
 
 .navbar.scrolled {
-    box-shadow: var(--shadow-lg);
+    box-shadow: var(--shadow-md);
 }
 
 .navbar .container {
@@ -367,15 +374,15 @@ body {
 .gradient-orb {
     position: absolute;
     border-radius: 50%;
-    filter: blur(100px);
-    opacity: 0.3;
+    filter: blur(80px);
+    opacity: 0.15;
     animation: float 20s ease-in-out infinite;
 }
 
 .orb-1 {
     width: 500px;
     height: 500px;
-    background: var(--primary);
+    background: var(--color-light-purple);
     top: -10%;
     left: -10%;
     animation-delay: 0s;
@@ -384,7 +391,7 @@ body {
 .orb-2 {
     width: 400px;
     height: 400px;
-    background: var(--secondary);
+    background: var(--color-medium-purple);
     bottom: -10%;
     right: -10%;
     animation-delay: 5s;
@@ -393,7 +400,7 @@ body {
 .orb-3 {
     width: 300px;
     height: 300px;
-    background: var(--accent);
+    background: var(--color-pink);
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
@@ -457,7 +464,7 @@ body {
 }
 
 .highlight {
-    background: linear-gradient(135deg, var(--primary-light), var(--secondary), var(--accent));
+    background: linear-gradient(135deg, var(--color-medium-purple), var(--color-pink), var(--color-dark-purple));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -532,8 +539,9 @@ body {
 
 .btn-primary {
     background: var(--gradient-primary);
-    color: white;
-    box-shadow: var(--shadow-lg);
+    color: var(--color-deep-purple);
+    font-weight: 600;
+    box-shadow: var(--shadow-md);
 }
 
 /* Override with theme-specific gradients */
@@ -555,18 +563,18 @@ body {
 
 .btn-primary:hover {
     transform: translateY(-2px);
-    box-shadow: var(--shadow-xl), var(--shadow-glow);
+    box-shadow: var(--shadow-lg), var(--shadow-glow);
 }
 
 .btn-secondary {
-    background: var(--bg-secondary);
-    color: var(--text-primary);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: white;
+    color: var(--color-deep-purple);
+    border: 2px solid var(--color-light-purple);
 }
 
 .btn-secondary:hover {
-    background: var(--bg-hover);
-    border-color: var(--primary);
+    background: var(--color-light-purple);
+    border-color: var(--color-medium-purple);
     transform: translateY(-2px);
 }
 
@@ -740,24 +748,24 @@ body {
     top: 0;
     width: 20px;
     height: 20px;
-    background: var(--primary);
+    background: var(--color-medium-purple);
     border: 4px solid var(--bg-primary);
     border-radius: 50%;
-    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.2);
+    box-shadow: 0 0 0 4px rgba(216, 136, 255, 0.2);
 }
 
 .timeline-content {
     background: var(--bg-card);
     padding: var(--spacing-md);
     border-radius: var(--radius-lg);
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border: 2px solid var(--color-light-purple);
     transition: all var(--transition-base);
 }
 
 .timeline-content:hover {
     transform: translateX(10px);
-    border-color: var(--primary);
-    box-shadow: var(--shadow-xl);
+    border-color: var(--color-medium-purple);
+    box-shadow: var(--shadow-lg);
 }
 
 .timeline-header {
@@ -1062,7 +1070,7 @@ body {
     background: var(--bg-card);
     padding: var(--spacing-md);
     border-radius: var(--radius-lg);
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border: 2px solid var(--color-light-purple);
     transition: all var(--transition-base);
     position: relative;
     overflow: hidden;
@@ -1075,7 +1083,7 @@ body {
     left: 0;
     width: 4px;
     height: 100%;
-    background: var(--gradient-primary);
+    background: var(--gradient-secondary);
     transform: scaleY(0);
     transition: transform var(--transition-base);
 }
@@ -1099,8 +1107,8 @@ body {
 
 .publication-card:hover {
     transform: translateX(10px);
-    border-color: var(--primary);
-    box-shadow: var(--shadow-xl);
+    border-color: var(--color-medium-purple);
+    box-shadow: var(--shadow-lg);
 }
 
 .publication-card:hover::before {
@@ -1122,12 +1130,12 @@ body {
 }
 
 .publication-badge.q1 {
-    background: linear-gradient(135deg, #10b981, #059669);
+    background: linear-gradient(135deg, var(--color-medium-purple), var(--color-dark-purple));
     color: white;
 }
 
 .publication-badge.q2 {
-    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    background: linear-gradient(135deg, var(--color-pink), var(--color-medium-purple));
     color: white;
 }
 
@@ -1151,9 +1159,9 @@ body {
 }
 
 .publication-status.submitted {
-    background: rgba(245, 158, 11, 0.1);
-    border: 1px solid rgba(245, 158, 11, 0.3);
-    color: var(--warning);
+    background: rgba(232, 116, 154, 0.1);
+    border: 1px solid rgba(232, 116, 154, 0.3);
+    color: var(--color-pink);
 }
 
 .publication-status.published {
@@ -1163,9 +1171,9 @@ body {
 }
 
 .publication-status.revision {
-    background: rgba(59, 130, 246, 0.1);
-    border: 1px solid rgba(59, 130, 246, 0.3);
-    color: #3b82f6;
+    background: rgba(113, 74, 149, 0.1);
+    border: 1px solid rgba(113, 74, 149, 0.3);
+    color: var(--color-dark-purple);
 }
 
 .publication-status.ongoing {
@@ -1181,9 +1189,9 @@ body {
 }
 
 .publication-status.under-review {
-    background: rgba(245, 158, 11, 0.1);
-    border: 1px solid rgba(245, 158, 11, 0.3);
-    color: var(--warning);
+    background: rgba(232, 116, 154, 0.1);
+    border: 1px solid rgba(232, 116, 154, 0.3);
+    color: var(--color-pink);
 }
 
 .publication-title {
