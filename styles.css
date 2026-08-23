@@ -96,14 +96,14 @@ body {
     text-decoration: none;
     font-weight: 500;
     font-size: 0.95rem;
-    border-radius: var(--radius-sm);
+    border-radius: 0;
     transition: var(--transition);
 }
 
 .nav-link:hover,
 .nav-link.active {
     color: var(--color-dark-purple);
-    background: var(--color-light-purple);
+    background: transparent;
 }
 
 .nav-controls {
@@ -113,11 +113,11 @@ body {
 }
 
 .download-cv {
-    background: linear-gradient(135deg, var(--color-dark-purple), var(--color-medium-purple));
-    color: var(--white);
-    border: none;
+    background: transparent;
+    color: var(--color-dark-purple);
+    border: 1px solid var(--color-dark-purple);
     padding: 10px 20px;
-    border-radius: var(--radius-md);
+    border-radius: 0;
     cursor: pointer;
     font-weight: 600;
     transition: var(--transition);
@@ -128,7 +128,9 @@ body {
 
 .download-cv:hover {
     transform: translateY(-2px);
-    box-shadow: var(--shadow-md);
+    box-shadow: none;
+    background: var(--color-dark-purple);
+    color: var(--white);
 }
 
 .hamburger {
@@ -246,15 +248,15 @@ body {
     justify-content: center;
     width: 44px;
     height: 44px;
-    background: var(--gray-100);
-    border-radius: var(--radius-md);
+    background: transparent;
+    border-radius: 0;
     color: var(--color-dark-purple);
     transition: var(--transition);
 }
 
 .social-link:hover {
-    background: linear-gradient(135deg, var(--color-dark-purple), var(--color-medium-purple));
-    color: var(--white);
+    background: transparent;
+    color: var(--color-pink);
     transform: translateY(-3px);
 }
 
@@ -265,18 +267,18 @@ body {
 }
 
 .stat-card {
-    background: var(--white);
-    border: 2px solid var(--color-light-purple);
-    border-radius: var(--radius-lg);
-    padding: 24px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 24px 0;
     text-align: center;
     transition: var(--transition);
 }
 
 .stat-card:hover {
-    border-color: var(--color-medium-purple);
+    border-color: transparent;
     transform: translateY(-4px);
-    box-shadow: var(--shadow-lg);
+    box-shadow: none;
 }
 
 .stat-number {
@@ -351,16 +353,16 @@ body {
 }
 
 .timeline-content {
-    background: var(--white);
-    border-radius: var(--radius-lg);
-    padding: 28px;
-    border: 1px solid var(--gray-200);
+    background: transparent;
+    border-radius: 0;
+    padding: 20px 0;
+    border: none;
     transition: var(--transition);
 }
 
 .timeline-content:hover {
-    border-color: var(--color-light-purple);
-    box-shadow: var(--shadow-md);
+    border-color: transparent;
+    box-shadow: none;
 }
 
 .timeline-header {
@@ -446,26 +448,27 @@ body {
 }
 
 .tag {
-    background: var(--color-light-purple);
+    background: transparent;
     color: var(--color-dark-purple);
     padding: 6px 14px;
-    border-radius: 20px;
+    border-radius: 0;
     font-size: 0.85rem;
     font-weight: 500;
+    border: 1px solid var(--color-light-purple);
 }
 
 /* Education */
 .education-card {
-    background: var(--white);
-    border: 1px solid var(--gray-200);
-    border-radius: var(--radius-lg);
-    padding: 32px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 32px 0;
     transition: var(--transition);
 }
 
 .education-card:hover {
-    border-color: var(--color-light-purple);
-    box-shadow: var(--shadow-md);
+    border-color: transparent;
+    box-shadow: none;
 }
 
 .education-header {
@@ -544,11 +547,11 @@ body {
 }
 
 .filter-btn {
-    background: var(--white);
-    border: 1px solid var(--gray-200);
+    background: transparent;
+    border: none;
     color: var(--text-gray);
     padding: 10px 20px;
-    border-radius: var(--radius-md);
+    border-radius: 0;
     cursor: pointer;
     font-weight: 500;
     transition: var(--transition);
@@ -556,8 +559,8 @@ body {
 
 .filter-btn:hover,
 .filter-btn.active {
-    background: var(--color-light-purple);
-    border-color: var(--color-medium-purple);
+    background: transparent;
+    border-color: transparent;
     color: var(--color-dark-purple);
 }
 
@@ -568,17 +571,17 @@ body {
 }
 
 .publication-card {
-    background: var(--white);
-    border: 1px solid var(--gray-200);
-    border-radius: var(--radius-lg);
-    padding: 24px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 24px 0;
     transition: var(--transition);
     position: relative;
 }
 
 .publication-card:hover {
-    border-color: var(--color-light-purple);
-    box-shadow: var(--shadow-md);
+    border-color: transparent;
+    box-shadow: none;
     transform: translateY(-4px);
 }
 
@@ -653,12 +656,13 @@ body {
 }
 
 .tag-small {
-    background: var(--color-light-purple);
+    background: transparent;
     color: var(--color-dark-purple);
     padding: 4px 10px;
-    border-radius: 12px;
+    border-radius: 0;
     font-size: 0.75rem;
     font-weight: 500;
+    border: 1px solid var(--color-light-purple);
 }
 
 .publication-link {
@@ -684,16 +688,16 @@ body {
 }
 
 .project-card {
-    background: var(--white);
-    border: 1px solid var(--gray-200);
-    border-radius: var(--radius-lg);
-    padding: 24px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 24px 0;
     transition: var(--transition);
 }
 
 .project-card:hover {
-    border-color: var(--color-light-purple);
-    box-shadow: var(--shadow-md);
+    border-color: transparent;
+    box-shadow: none;
     transform: translateY(-4px);
 }
 
@@ -740,12 +744,13 @@ body {
 }
 
 .tech-tag {
-    background: var(--gray-100);
+    background: transparent;
     color: var(--color-dark-purple);
     padding: 6px 12px;
-    border-radius: 20px;
+    border-radius: 0;
     font-size: 0.8rem;
     font-weight: 500;
+    border: 1px solid var(--gray-200);
 }
 
 /* Skills */
@@ -756,16 +761,16 @@ body {
 }
 
 .skill-category {
-    background: var(--white);
-    border: 1px solid var(--gray-200);
-    border-radius: var(--radius-lg);
-    padding: 24px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 24px 0;
     transition: var(--transition);
 }
 
 .skill-category:hover {
-    border-color: var(--color-light-purple);
-    box-shadow: var(--shadow-md);
+    border-color: transparent;
+    box-shadow: none;
 }
 
 .skill-category h3 {
@@ -794,17 +799,17 @@ body {
 }
 
 .award-card {
-    background: var(--white);
-    border: 1px solid var(--gray-200);
-    border-radius: var(--radius-lg);
-    padding: 24px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 24px 0;
     text-align: center;
     transition: var(--transition);
 }
 
 .award-card:hover {
-    border-color: var(--color-light-purple);
-    box-shadow: var(--shadow-md);
+    border-color: transparent;
+    box-shadow: none;
     transform: translateY(-4px);
 }
 
