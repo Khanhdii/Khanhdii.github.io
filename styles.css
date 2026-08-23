@@ -606,6 +606,26 @@ ul {
     flex-shrink: 0;
 }
 
+.journal-tag {
+    background: rgba(255, 201, 60, 0.15);
+    color: #D97706;
+}
+
+.conference-tag {
+    background: rgba(79, 70, 229, 0.15);
+    color: var(--accent-primary);
+}
+
+.submission-tag {
+    background: rgba(139, 92, 246, 0.15);
+    color: var(--accent-quaternary);
+}
+
+.ongoing-tag {
+    background: rgba(6, 214, 160, 0.15);
+    color: var(--accent-success);
+}
+
 .pub-content {
     flex: 1;
 }
@@ -614,6 +634,16 @@ ul {
     font-size: 15px;
     line-height: 1.6;
     margin-bottom: 8px;
+}
+
+.doi-link {
+    color: var(--accent-primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.doi-link:hover {
+    text-decoration: underline;
 }
 
 .pub-badge {
@@ -625,6 +655,26 @@ ul {
     font-weight: 600;
     color: var(--text-body);
     margin-right: 8px;
+}
+
+.q1-badge {
+    background: rgba(6, 214, 160, 0.15);
+    color: #059669;
+}
+
+.q2-badge {
+    background: rgba(255, 201, 60, 0.15);
+    color: #D97706;
+}
+
+.q4-badge {
+    background: rgba(139, 92, 246, 0.15);
+    color: var(--accent-quaternary);
+}
+
+.cofirst-badge {
+    background: rgba(255, 107, 74, 0.15);
+    color: var(--accent-secondary);
 }
 
 /* ========================================
