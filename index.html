@@ -14,7 +14,7 @@
         <div class="container">
             <div class="nav-brand">Khanh Duy</div>
             <ul class="nav-menu">
-                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#about" class="nav-link active">About</a></li>
                 <li><a href="#experience" class="nav-link">Experience</a></li>
                 <li><a href="#education" class="nav-link">Education</a></li>
                 <li><a href="#publications" class="nav-link">Publications</a></li>
@@ -23,29 +23,6 @@
                 <li><a href="#skills" class="nav-link">Skills</a></li>
             </ul>
             <div class="nav-controls">
-                <div class="theme-selector">
-                    <button class="theme-toggle" id="themeToggle" title="Choose Theme">
-                        <i class="fas fa-palette"></i>
-                    </button>
-                    <div class="theme-dropdown" id="themeDropdown">
-                        <button class="theme-option" data-theme="blue" title="Blue Theme">
-                            <div class="theme-preview blue"></div>
-                            <span>Blue</span>
-                        </button>
-                        <button class="theme-option" data-theme="purple" title="Purple Theme">
-                            <div class="theme-preview purple"></div>
-                            <span>Purple</span>
-                        </button>
-                        <button class="theme-option" data-theme="green" title="Green Theme">
-                            <div class="theme-preview green"></div>
-                            <span>Green</span>
-                        </button>
-                        <button class="theme-option" data-theme="orange" title="Orange Theme">
-                            <div class="theme-preview orange"></div>
-                            <span>Orange</span>
-                        </button>
-                    </div>
-                </div>
                 <button class="download-cv" id="downloadCV" title="Download CV as PDF">
                     <i class="fas fa-download"></i>
                 </button>
@@ -58,86 +35,77 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="hero" id="about">
-        <div class="hero-background">
-            <div class="gradient-orb orb-1"></div>
-            <div class="gradient-orb orb-2"></div>
-            <div class="gradient-orb orb-3"></div>
-        </div>
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-badge">
-                    <i class="fas fa-award"></i>
-                    <span>Valedictorian Faculty of IT in IUH 2025</span>
-                </div>
-                <h1 class="hero-title">
-                    <span class="highlight">Cao Phan Khanh Duy</span>
-                </h1>
-                <h2 class="hero-subtitle">Data Scientist / AI Engineer</h2>
-                <p class="hero-description">
-                    Data Scientist with ∼2 years of experience building machine learning systems, product analytics pipelines,
-                    and predictive models for AI products and marketing optimization. Experienced in developing end-to-end
-                    ML workflows from large-scale data processing to model deployment, generating measurable business impact
-                    across SaaS products and data-driven platforms.
-                </p>
-                <div class="hero-stats">
-                    <div class="stat-item">
-                        <div class="stat-number">10+</div>
-                        <div class="stat-label">Research Papers</div>
+    <!-- Tab Content Container -->
+    <main class="tab-container">
+        <!-- About Tab -->
+        <section class="tab-content active" id="about">
+            <div class="container">
+                <div class="about-section">
+                    <div class="about-intro">
+                        <h1 class="about-title">Xin chào, mình là <span class="highlight">Cao Phan Khánh Duy</span></h1>
+                        <p class="about-role">Data Scientist / AI Engineer</p>
+                        <p class="about-description">
+                            Mình là Data Scientist với khoảng 2 năm kinh nghiệm xây dựng các hệ thống machine learning, 
+                            pipelines phân tích sản phẩm, và mô hình dự đoán cho các sản phẩm AI và tối ưu hóa marketing. 
+                            Mình có kinh nghiệm phát triển các quy trình ML end-to-end từ xử lý dữ liệu quy mô lớn đến 
+                            triển khai mô hình, tạo ra tác động kinh doanh đo lường được across các sản phẩm SaaS và 
+                            nền tảng data-driven.
+                        </p>
+                        <div class="about-contact">
+                            <a href="tel:+84978650231" class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                +84-978-650-231
+                            </a>
+                            <a href="mailto:hauduy20122002@gmail.com" class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                hauduy20122002@gmail.com
+                            </a>
+                            <span class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Hồ Chí Minh, Việt Nam
+                            </span>
+                        </div>
+                        <div class="about-social">
+                            <a href="https://github.com/Khanhdii" class="social-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/cao-phan-kh%C3%A1nh-duy-47a011305/" class="social-link" target="_blank">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#contact" class="social-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
                     </div>
-                    <div class="stat-item">
-                        <div class="stat-number">3.77</div>
-                        <div class="stat-label">GPA / 4.00</div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">Research Papers</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">3.77</div>
+                            <div class="stat-label">GPA / 4.00</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">#1</div>
+                            <div class="stat-label">Faculty Rank</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">2+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
                     </div>
-                    <div class="stat-item">
-                        <div class="stat-number">#1</div>
-                        <div class="stat-label">Faculty Rank</div>
-                    </div>
-                </div>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">
-                        <i class="fas fa-envelope"></i>
-                        Get In Touch
-                    </a>
-                    <a href="https://github.com/Khanhdii" class="btn btn-secondary" target="_blank">
-                        <i class="fab fa-github"></i>
-                        GitHub
-                    </a>
-                    <a href="https://www.linkedin.com/in/cao-phan-kh%C3%A1nh-duy-47a011305/" class="btn btn-secondary" target="_blank">
-                        <i class="fab fa-linkedin"></i>
-                        LinkedIn
-                    </a>
-                </div>
-                <div class="hero-contact">
-                    <a href="tel:+84978650231" class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        +84-978-650-231
-                    </a>
-                    <a href="mailto:hauduy20122002@gmail.com" class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        hauduy20122002@gmail.com
-                    </a>
-                    <span class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        Ho Chi Minh City, Vietnam
-                    </span>
                 </div>
             </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="mouse"></div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Experience -->
-    <section class="experience section" id="experience">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Experience</h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="timeline">
+        <!-- Experience Tab -->
+        <section class="tab-content" id="experience">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Kinh nghiệm làm việc</h2>
+                </div>
+                <div class="timeline">
                 <!-- MISA Corporation -->
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
@@ -286,16 +254,14 @@
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Education -->
-    <section class="education section" id="education">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Education</h2>
-                <div class="section-line"></div>
-            </div>
+        <!-- Education Tab -->
+        <section class="tab-content" id="education">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Học vấn</h2>
+                </div>
             <div class="education-card">
                 <div class="education-header">
                     <div class="education-icon">
@@ -352,19 +318,17 @@
                     <li><i class="fas fa-check-circle"></i> 6× merit-based scholarships (Top 5% over consecutive terms)</li>
                 </ul>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Publications -->
-    <section class="publications section" id="publications">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Patents & Publications</h2>
-                <div class="section-line"></div>
-                <p class="section-subtitle">First author of 10+ publications including Q1/Q2 journals and conferences</p>
-            </div>
-            
-            <div class="publication-filters">
+        <!-- Publications Tab -->
+        <section class="tab-content" id="publications">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Patents & Publications</h2>
+                    <p class="section-subtitle">First author of 10+ publications including Q1/Q2 journals and conferences</p>
+                </div>
+                
+                <div class="publication-filters">
                 <button class="filter-btn active" data-filter="all">All</button>
                 <button class="filter-btn" data-filter="q1">Q1</button>
                 <button class="filter-btn" data-filter="q2">Q2</button>
@@ -547,7 +511,7 @@
                 <!-- Submitted Q1 -->
                 <div class="publication-card" data-category="q1 submitted">
                     <div class="publication-badge q1">Q1</div>
-                    <div class="publication-status submitted">Submitted</div>
+                    <div class="publication-status submitted">Submitted to Food Chemistry</div>
                     <h3 class="publication-title">MobileNetV2-13 with MiniCSAM: A Lightweight Attention-Enhanced Model for Meat Freshness Assessment</h3>
                     <p class="publication-authors"><strong>K.-D. Cao-Phan*</strong>, D. H. Khang, T. H. H. Tran, D. N. M. Khang, and H. Q. Bui</p>
                     <p class="publication-venue">Food Chemistry, 2025</p>
@@ -558,17 +522,15 @@
                 </div>
 
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Projects -->
-    <section class="projects section" id="projects">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="projects-grid">
+        <!-- Projects Tab -->
+        <section class="tab-content" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+                <div class="projects-grid">
                 <!-- Financial Signal Generator -->
                 <div class="project-card">
                     <div class="project-header">
@@ -627,17 +589,15 @@
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Skills -->
-    <section class="skills section" id="skills">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Skills</h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="skills-list">
+        <!-- Skills Tab -->
+        <section class="tab-content" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Skills</h2>
+                </div>
+                <div class="skills-list">
                 <div class="skill-category">
                     <h3><i class="fas fa-flask"></i> Research</h3>
                     <p>Experimental design, model evaluation, error analysis</p>
@@ -659,17 +619,15 @@
                     <p>Docker, monitoring & drift detection</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Awards -->
-    <section class="awards section" id="awards">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Honors, Awards & Activities</h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="awards-grid">
+        <!-- Awards Tab -->
+        <section class="tab-content" id="awards">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Honors, Awards & Activities</h2>
+                </div>
+                <div class="awards-grid">
                 <div class="award-card">
                     <div class="award-icon bronze">
                         <i class="fas fa-medal"></i>
@@ -735,49 +693,48 @@
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact -->
-    <section class="contact section" id="contact">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Get In Touch</h2>
-                <div class="section-line"></div>
-                <p class="section-subtitle">I'm always open to discussing new opportunities, collaborations, or research ideas</p>
+        <!-- Contact Section (always visible) -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">I'm always open to discussing new opportunities, collaborations, or research ideas</p>
+                </div>
+                <div class="contact-grid">
+                    <a href="mailto:hauduy20122002@gmail.com" class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>hauduy20122002@gmail.com</p>
+                    </a>
+                    <a href="tel:+84978650231" class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p>+84-978-650-231</p>
+                    </a>
+                    <a href="https://github.com/Khanhdii" class="contact-card" target="_blank">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p>@Khanhdii</p>
+                    </a>
+                    <a href="https://www.linkedin.com/in/cao-phan-kh%C3%A1nh-duy-47a011305/" class="contact-card" target="_blank">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <h3>LinkedIn</h3>
+                        <p>Cao Phan Khanh Duy</p>
+                    </a>
+                </div>
             </div>
-            <div class="contact-grid">
-                <a href="mailto:hauduy20122002@gmail.com" class="contact-card">
-                    <div class="contact-icon">
-                        <i class="fas fa-envelope"></i>
-                    </div>
-                    <h3>Email</h3>
-                    <p>hauduy20122002@gmail.com</p>
-                </a>
-                <a href="tel:+84978650231" class="contact-card">
-                    <div class="contact-icon">
-                        <i class="fas fa-phone"></i>
-                    </div>
-                    <h3>Phone</h3>
-                    <p>+84-978-650-231</p>
-                </a>
-                <a href="https://github.com/Khanhdii" class="contact-card" target="_blank">
-                    <div class="contact-icon">
-                        <i class="fab fa-github"></i>
-                    </div>
-                    <h3>GitHub</h3>
-                    <p>@Khanhdii</p>
-                </a>
-                <a href="https://www.linkedin.com/in/cao-phan-kh%C3%A1nh-duy-47a011305/" class="contact-card" target="_blank">
-                    <div class="contact-icon">
-                        <i class="fab fa-linkedin"></i>
-                    </div>
-                    <h3>LinkedIn</h3>
-                    <p>Cao Phan Khanh Duy</p>
-                </a>
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
