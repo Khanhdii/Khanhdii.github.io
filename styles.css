@@ -374,7 +374,6 @@ ul {
    EDUCATION SECTION
    ======================================== */
 .education-card {
-    max-width: 900px;
     padding: 0;
 }
 
@@ -483,7 +482,6 @@ ul {
 
 .timeline {
     position: relative;
-    padding-left: 40px;
 }
 
 .timeline::before {
@@ -498,6 +496,9 @@ ul {
 
 .timeline-item {
     position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
     margin-bottom: 32px;
 }
 
@@ -506,18 +507,19 @@ ul {
 }
 
 .timeline-dot {
-    position: absolute;
-    left: -40px;
-    top: 24px;
+    position: relative;
+    flex-shrink: 0;
     width: 24px;
     height: 24px;
+    margin-top: 4px;
     border-radius: 50%;
     border: 3px solid var(--bg-primary);
     z-index: 1;
 }
 
 .timeline-card {
-    max-width: 800px;
+    flex: 1;
+    min-width: 0;
     padding: 0;
 }
 
@@ -766,7 +768,6 @@ ul {
     display: flex;
     flex-direction: column;
     gap: 20px;
-    max-width: 800px;
 }
 
 .activity-item {
@@ -931,6 +932,11 @@ ul {
     .awards-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+    
+    .education-card,
+    .activities-list {
+        max-width: 100%;
+    }
 }
 
 @media (max-width: 768px) {
@@ -992,16 +998,15 @@ ul {
         text-align: left;
     }
     
-    .timeline {
-        padding-left: 30px;
+    .timeline-item {
+        gap: 16px;
     }
     
     .timeline::before {
-        left: 6px;
+        left: 7px;
     }
     
     .timeline-dot {
-        left: -30px;
         width: 16px;
         height: 16px;
     }
