@@ -551,6 +551,108 @@ ul {
     margin-bottom: 16px;
 }
 
+/* ── Industry experience: project blocks ── */
+.exp-project {
+    padding: 14px 0 14px 16px;
+    margin-bottom: 14px;
+    border-left: 2px solid var(--border-color);
+}
+
+.exp-project:last-child {
+    margin-bottom: 0;
+}
+
+.exp-project-head {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+}
+
+.exp-project-label {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent-quaternary);
+}
+
+.exp-project-name {
+    font-size: 16px;
+    font-weight: 600;
+    font-style: italic;
+    color: var(--text-primary);
+}
+
+.exp-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    font-size: 13.5px;
+    color: var(--text-body);
+    margin-bottom: 5px;
+}
+
+.exp-meta strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.exp-meta-sep {
+    color: var(--text-muted);
+}
+
+.exp-stack {
+    font-size: 13.5px;
+    color: var(--text-body);
+    margin-bottom: 8px;
+}
+
+.exp-stack strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.exp-bullets {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    list-style: none;
+}
+
+.exp-bullets li {
+    position: relative;
+    padding-left: 18px;
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: var(--text-body);
+}
+
+.exp-bullets li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent-quaternary);
+    opacity: 0.55;
+}
+
+.exp-bullets li strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+@media (max-width: 640px) {
+    .exp-project {
+        padding-left: 12px;
+    }
+}
+
 /* ========================================
    PUBLICATIONS
    ======================================== */

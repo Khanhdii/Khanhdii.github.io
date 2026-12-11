@@ -130,43 +130,198 @@
             <div class="timeline-section">
                 <h3 class="timeline-title" style="color: var(--accent-quaternary);">Industry Experience</h3>
                 <div class="timeline">
+
+                    <!-- ══ MISA Corporation ══ -->
                     <div class="timeline-item">
                         <div class="timeline-dot" style="background: var(--accent-quaternary);"></div>
                         <div class="timeline-card card">
                             <div class="timeline-header">
                                 <div>
                                     <h3 class="card-title">MISA Corporation</h3>
-                                    <p class="card-subtitle">Hanoi, Vietnam</p>
+                                    <p class="card-subtitle">Data Scientist (Full-time)</p>
                                 </div>
                                 <span class="timeline-date">12/2025 – Present</span>
                             </div>
-                            <p class="role" style="color: var(--accent-quaternary);">Data Scientist (Full-time)</p>
-                            <ul class="bullet-list">
-                                <li><strong>Tax Fraud Detection Platform (MISA × General Department of Taxation):</strong> Designed the Generative AI investigation layer using a LangGraph-based multi-agent system, Text-to-SQL engine, and LLM-powered report generation; integrated Neo4j graph analytics into agent reasoning; developed the end-to-end application stack (FastAPI, database schema, investigator UI)</li>
-                                <li><strong>Customer Retention Modeling:</strong> Built an end-to-end churn prediction platform across 18 SaaS products with four prediction horizons; improved model performance by <span class="highlight" style="color: var(--accent-success);">5–20%</span>, reduced development time by <span class="highlight" style="color: var(--accent-success);">50%</span>; pre/post cohort analysis showed churn reduction from 10% to 4% (est. annual savings: <span class="highlight" style="color: var(--accent-success);">10B VND</span>)</li>
-                                <li><strong>Lead Scoring:</strong> Owned technical development of lead scoring models across 12 SaaS products, achieving Lift@10 of <span class="highlight" style="color: var(--accent-success);">1.23–2.93</span> in back-testing</li>
-                                <li><strong>Open-Vocabulary NER (Project Lead):</strong> Led development of an Open-Vocabulary NER system for accounting voucher automation, fine-tuning foundation models and deploying scalable inference services on Run:AI</li>
-                                <li><strong>Digital Ads Monitoring:</strong> Contributed to data pipelines integrating Facebook, Google, TikTok Ads, and CRM data (~36,700 records/month), contributing to a <span class="highlight" style="color: var(--accent-success);">~10% improvement</span> in advertising efficiency (est. annual savings: <span class="highlight" style="color: var(--accent-success);">20B VND</span>)</li>
-                            </ul>
+
+                            <!-- Project 1: Customer Retention & Churn Prediction -->
+                            <div class="exp-project">
+                                <div class="exp-project-head">
+                                    <span class="exp-project-label">Project:</span>
+                                    <span class="exp-project-name">Customer Retention &amp; Churn Prediction Platform</span>
+                                </div>
+                                <div class="exp-meta">
+                                    <span><strong>Role:</strong> Data Scientist (12/2025–03/2026), Project Lead (04/2026–Present)</span>
+                                    <span class="exp-meta-sep">|</span>
+                                    <span><strong>Team Size:</strong> 6 members</span>
+                                    <span class="exp-meta-sep">|</span>
+                                    <span><strong>Duration:</strong> 12/2025 – Present</span>
+                                </div>
+                                <div class="exp-stack"><strong>Tech Stack:</strong> Airflow, ClickHouse, SQL, XGBoost, SHAP, Optuna, Python, Cohort Analysis</div>
+                                <ul class="exp-bullets">
+                                    <li><strong>Objective:</strong> Built an end-to-end churn prediction platform (4 horizons: now, 30-, 60-, 90-day) across 18 SaaS products, combining a behaviour-based churn definition.</li>
+                                    <li><strong>Contribution:</strong> Designed the per-subscription labelling logic and PIT-safe feature set; weekly Airflow training and daily inference pushed to CRM, plus a dashboard to measure CS retention effectiveness; owned SHAP-based model explanation and the pre–post reactivation measurement dashboard; led the team from 04/2026.</li>
+                                    <li><strong>Impact:</strong> Cut feature-query development time by <span class="highlight" style="color: var(--accent-success);">~50%</span>; reactivation rate of flagged churn-risk customers rose from <span class="highlight" style="color: var(--accent-success);">0.67% to 7.09%</span> (+6.42 pp, 2025 vs. 2026 pre–post analysis).</li>
+                                </ul>
+                            </div>
+
+                            <!-- Project 2: Cross-Sell Lead Scoring -->
+                            <div class="exp-project">
+                                <div class="exp-project-head">
+                                    <span class="exp-project-label">Project:</span>
+                                    <span class="exp-project-name">Cross-Sell Lead Scoring Models</span>
+                                </div>
+                                <div class="exp-meta">
+                                    <span><strong>Role:</strong> Project Lead</span>
+                                    <span class="exp-meta-sep">|</span>
+                                    <span><strong>Team Size:</strong> 4 members</span>
+                                    <span class="exp-meta-sep">|</span>
+                                    <span><strong>Duration:</strong> 08/2026 – 11/2026</span>
+                                </div>
+                                <div class="exp-stack"><strong>Tech Stack:</strong> Python, Scikit-learn, XGBoost, SQL</div>
+                                <ul class="exp-bullets">
+                                    <li><strong>Objective:</strong> Built lead-scoring models to prioritise cross-sell opportunities for AMIS Process, AMIS CRM and AMIS Accounting, from business requirement analysis and leakage-safe label design through feature engineering, scoring and online A/B testing against the existing rule-based targeting.</li>
+                                    <li><strong>Contribution:</strong> Defined the cross-sell labelling scheme for all three products; wrote the extraction queries and feature pipeline; trained and validated the AMIS Process model with ~40 leakage-safe features and ran the production A/B test.</li>
+                                    <li><strong>Impact:</strong> <span class="highlight" style="color: var(--accent-success);">AUC 0.78–0.80</span>; A/B test on AMIS Process delivered <span class="highlight" style="color: var(--accent-success);">~2× conversion</span> over the legacy rule set (~20% vs. ~10%).</li>
+                                </ul>
+                            </div>
+
+                            <!-- Project 3: Tax Fraud & Anomaly Detection -->
+                            <div class="exp-project">
+                                <div class="exp-project-head">
+                                    <span class="exp-project-label">Project:</span>
+                                    <span class="exp-project-name">Tax Fraud &amp; Anomaly Detection Platform — General Department of Taxation (Vietnam)</span>
+                                </div>
+                                <div class="exp-meta">
+                                    <span><strong>Role:</strong> Data Scientist / AI Engineer</span>
+                                    <span class="exp-meta-sep">|</span>
+                                    <span><strong>Team Size:</strong> 13 members</span>
+                                    <span class="exp-meta-sep">|</span>
+                                    <span><strong>Duration:</strong> 03/2026 – 05/2026 (PoC); 07/2026 – Present (Official)</span>
+                                </div>
+                                <div class="exp-stack"><strong>Tech Stack:</strong> LangGraph, LLMs, Text-to-SQL, Neo4j, FastAPI, CatBoost, Embeddings, Doris/Oracle, SQL</div>
+                                <ul class="exp-bullets">
+                                    <li><strong>Objective:</strong> Delivered a national-scale tax anomaly detection platform on ~40B invoice line items (~15TB, 2022–present) covering anomaly detection and goods/service name standardisation, with a GenAI investigation layer explaining <em>why</em> a taxpayer is flagged — deployed fully on-premise inside the Tax authority's infrastructure (no external APIs or LLM calls).</li>
+                                    <li><strong>Contribution:</strong> Owned the Generative AI explanation layer (LangGraph multi-agent + Text-to-SQL over invoice/declaration data, Neo4j graph analytics for related-party fraud rings) and the FastAPI backend, DB schema and report-generation UI; additionally built two ML modules: (i) industry classification from outbound invoices to recover unregistered secondary business lines, and (ii) abnormal shift detection in a taxpayer's sold-goods profile.</li>
+                                    <li><strong>Impact:</strong> PoC accepted by the Department of Tax Compliance Management; moved to <span class="highlight" style="color: var(--accent-success);">official deployment from 07/2026</span>, piloting on real provincial data (Bac Ninh) with a held-out test set owned by the authority; supervised fraud classification scoped for the next phase once prosecution labels are released.</li>
+                                </ul>
+                            </div>
+
+                            <!-- Project 4: Open-Vocabulary NER -->
+                            <div class="exp-project">
+                                <div class="exp-project-head">
+                                    <span class="exp-project-label">Project:</span>
+                                    <span class="exp-project-name">Open-Vocabulary NER for Accounting Vouchers</span>
+                                </div>
+                                <div class="exp-meta">
+                                    <span><strong>Role:</strong> AI Engineer</span>
+                                    <span class="exp-meta-sep">|</span>
+                                    <span><strong>Team Size:</strong> 1 member</span>
+                                    <span class="exp-meta-sep">|</span>
+                                    <span><strong>Duration:</strong> 02/2026 – 03/2026</span>
+                                </div>
+                                <div class="exp-stack"><strong>Tech Stack:</strong> Qwen, vLLM, Run:AI, FastAPI, Python</div>
+                                <ul class="exp-bullets">
+                                    <li><strong>Objective:</strong> Automated accounting-voucher data entry with an open-vocabulary NER system that extracts arbitrary, user-defined fields from vouchers by fine-tuning Qwen foundation models and serving them via vLLM on Run:AI GPU infrastructure behind FastAPI services.</li>
+                                    <li><strong>Contribution:</strong> Built end to end — fine-tuning strategy, evaluation protocol, and scalable inference deployment on Run:AI.</li>
+                                    <li><strong>Impact:</strong> <span class="highlight" style="color: var(--accent-success);">96% extraction accuracy</span>.</li>
+                                </ul>
+                            </div>
+
+                            <!-- Project 5: Revenue Forecasting -->
+                            <div class="exp-project">
+                                <div class="exp-project-head">
+                                    <span class="exp-project-label">Project:</span>
+                                    <span class="exp-project-name">Revenue Forecasting &amp; Policy Simulation</span>
+                                </div>
+                                <div class="exp-meta">
+                                    <span><strong>Role:</strong> Data Scientist</span>
+                                    <span class="exp-meta-sep">|</span>
+                                    <span><strong>Team Size:</strong> 6 members</span>
+                                    <span class="exp-meta-sep">|</span>
+                                    <span><strong>Duration:</strong> 10/2026 – Present</span>
+                                </div>
+                                <div class="exp-stack"><strong>Tech Stack:</strong> Python, SQL, Time-Series Models, Exogenous Regressors, Scenario Analysis</div>
+                                <ul class="exp-bullets">
+                                    <li><strong>Objective:</strong> Forecasting revenue by business unit and product for MISA, going beyond pure time-series by modelling exogenous business drivers so leadership can simulate how policy changes (pricing, promotion, retention effort) shift future revenue.</li>
+                                    <li><strong>Contribution:</strong> Own the churn-induced revenue-loss forecasting component, linking churn predictions to revenue impact, and the exogenous-variable design used for what-if policy scenarios.</li>
+                                    <li><strong>Status:</strong> In progress</li>
+                                </ul>
+                            </div>
+
+                            <!-- Project 6: Analytic Agent for Data 360 -->
+                            <div class="exp-project">
+                                <div class="exp-project-head">
+                                    <span class="exp-project-label">Project:</span>
+                                    <span class="exp-project-name">Analytic Agent for Data 360</span>
+                                </div>
+                                <div class="exp-meta">
+                                    <span><strong>Role:</strong> Data Science Lead</span>
+                                    <span class="exp-meta-sep">|</span>
+                                    <span><strong>Team Size:</strong> 10 members</span>
+                                    <span class="exp-meta-sep">|</span>
+                                    <span><strong>Duration:</strong> 11/2026 – Present</span>
+                                </div>
+                                <div class="exp-stack"><strong>Tech Stack:</strong> AVA AgentWork, MCP Tools, LLMs, Text-to-SQL, Python</div>
+                                <ul class="exp-bullets">
+                                    <li><strong>Objective:</strong> Building a conversational analytics agent on MISA's internal AVA AgentWork platform that answers company-level questions (revenue, departmental KPIs), interprets charts and ML model outputs, and auto-generates full reports from a natural-language brief via orchestrated MCP tools.</li>
+                                    <li><strong>Contribution:</strong> Lead a 7-member team — tool/agent architecture, task breakdown, MCP tool specifications and integration with AgentWork, plus review of the natural-language-to-report generation flow.</li>
+                                    <li><strong>Status:</strong> In active development</li>
+                                </ul>
+                            </div>
                         </div>
                     </div>
+
+                    <!-- ══ Nam Viet Media (MS Digital) ══ -->
                     <div class="timeline-item">
                         <div class="timeline-dot" style="background: var(--accent-quaternary);"></div>
                         <div class="timeline-card card">
                             <div class="timeline-header">
                                 <div>
                                     <h3 class="card-title">Nam Viet Media (MS Digital)</h3>
-                                    <p class="card-subtitle">Ho Chi Minh City, Vietnam</p>
+                                    <p class="card-subtitle">Data Scientist (Full-time)</p>
                                 </div>
                                 <span class="timeline-date">02/2025 – 11/2025</span>
                             </div>
-                            <p class="role" style="color: var(--accent-quaternary);">Data Scientist (Full-time)</p>
-                            <ul class="bullet-list">
-                                <li>Built a personalized music recommendation system for MuVi.vn (<span class="highlight" style="color: var(--accent-success);">30K+ MAU</span>) using user behavior and audio features</li>
-                                <li>Developed automated KPI pipelines using n8n, reducing reporting time by <span class="highlight" style="color: var(--accent-success);">~90%</span></li>
-                                <li>Designed an AI-powered content automation system integrating generative AI (video, TTS, LLM) and browser automation</li>
-                                <li>Impact: <span class="highlight" style="color: var(--accent-success);">~300M VND/year</span> in cost savings, <span class="highlight" style="color: var(--accent-success);">5×</span> content output</li>
-                            </ul>
+
+                            <!-- Project 1: Music Recommendation -->
+                            <div class="exp-project">
+                                <div class="exp-project-head">
+                                    <span class="exp-project-label">Project:</span>
+                                    <span class="exp-project-name">Personalised Music Recommendation System (MuVi.vn)</span>
+                                </div>
+                                <div class="exp-meta">
+                                    <span><strong>Role:</strong> Data Scientist</span>
+                                    <span class="exp-meta-sep">|</span>
+                                    <span><strong>Team Size:</strong> 3 members</span>
+                                    <span class="exp-meta-sep">|</span>
+                                    <span><strong>Duration:</strong> 02/2025 – 07/2025</span>
+                                </div>
+                                <div class="exp-stack"><strong>Tech Stack:</strong> Collaborative Filtering, Two-Tower, Lyric/Audio Embeddings, Learning-to-Rank, Python, SQL, Docker</div>
+                                <ul class="exp-bullets">
+                                    <li>Built a multi-stage personalised music recommender for <span class="highlight" style="color: var(--accent-success);">30K+ MAU</span>: hybrid candidate retrieval (item/user collaborative filtering + a two-tower model with lyric-embedding and audio features for cold-start songs), followed by a ranking model and a re-ranking layer for diversity, freshness and artist de-duplication.</li>
+                                </ul>
+                            </div>
+
+                            <!-- Project 2: AI Content Automation -->
+                            <div class="exp-project">
+                                <div class="exp-project-head">
+                                    <span class="exp-project-label">Project:</span>
+                                    <span class="exp-project-name">AI-Powered Content Automation Pipeline</span>
+                                </div>
+                                <div class="exp-meta">
+                                    <span><strong>Role:</strong> AI Engineer</span>
+                                    <span class="exp-meta-sep">|</span>
+                                    <span><strong>Team Size:</strong> Solo project</span>
+                                    <span class="exp-meta-sep">|</span>
+                                    <span><strong>Duration:</strong> 06/2025 – 11/2025</span>
+                                </div>
+                                <div class="exp-stack"><strong>Tech Stack:</strong> Generative AI, TTS, Video Synthesis, Playwright, n8n, Python</div>
+                                <ul class="exp-bullets">
+                                    <li><strong>Objective:</strong> Replaced manual daily social-media publishing with automated n8n workflows: LLM-written articles, text-to-speech voice-over and video synthesis for posts; plus a YouTube pipeline that segments livestreams into individual performances, generates titles/descriptions/thumbnails and auto-publishes with product-cart tagging via Playwright browser automation.</li>
+                                    <li><strong>Contribution:</strong> Sole owner — designed and implemented every stage: performance-boundary cutting logic, TTS/video assembly, metadata and thumbnail generation, and headless browser control for upload and cart attachment.</li>
+                                    <li><strong>Impact:</strong> <span class="highlight" style="color: var(--accent-success);">5× content output</span> with <span class="highlight" style="color: var(--accent-success);">~300M VND/yr</span> in operational cost savings.</li>
+                                </ul>
+                            </div>
                         </div>
                     </div>
                 </div>
